@@ -9,11 +9,13 @@
 #     username = str(input("enter username"))
 #     password = str(input("enter password"))
 # n = int(input("Enter num: "))
+
 # sum = 0
 # i = 1
 
 # while i <= n:
 #     sum = sum + i
+
 #     i = i + 1
 
 # print("Sum of first", n, "numbers is", sum)/
